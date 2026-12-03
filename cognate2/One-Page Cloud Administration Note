@@ -1,7 +1,15 @@
 # One-Page Cloud Administration Note
 
-* **Main Idea:**
+* **Main idea:** Explain cloud computing and its core focus clearly.
+    * Cloud computing is a technology that allows people to access computing resources, such as storage, software, servers, and databases, through the internet instead of relying only on their personal computers. Its main focus is providing convenient, on-demand access to resources that can be increased or reduced depending on the user's needs. According to the National Institute of Standards and Technology (NIST), cloud computing provides shared computing resources that can be accessed and managed with minimal effort (Mell & Grance, 2011).
 
-* **Concrete Example:**
+* **Concrete example:**
+    * A common example is Google Drive. Students can upload assignments, documents, and presentations to Google Drive and access them using different devices, such as laptops, tablets, and smartphones. They can also share files with classmates for group activities without transferring the files manually. This demonstrates how cloud computing makes storing, accessing, and sharing information more convenient.
 
 * **Responsible Implication:**
+    * One important implication is data privacy and security. Users should protect their accounts with strong passwords and multi-factor authentication, avoid sharing sensitive files with unauthorized people, and regularly check file permissions. Cloud security is a shared responsibility between the service provider and its users (Australian Cyber Security Centre, 2025).
+
+* **REFERENCES:**
+    * Grance, P. M. T. (2026, May 7). The NIST definition of cloud Computing. NIST. https://www.nist.gov/publications/nist-definition-cloud-computing
+
+    * Cyber Security Growth Partnership. (n.d.). Cloud shared responsibility model: Guidance for individuals and small and medium businesses. CGA (Cyber Security Growth Partnership). Retrieved December 3, 2026, from https://www.cyber.gov.au/publication/cloud-shared-responsibility-model-guidance-for-individuals-and-small-and-medium-businesses
